@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: data-engineering-pyspark
+Version: 0.1.1
+Summary: Um pipeline de dados com PySpark estruturado com boas práticas de engenharia de software.
+Author-email: Brenda da Silva Luz <rm358241@fiap.com.br>, Carlos Antonio Schiavini  <rm358420@fiap.com.br>, Eder de Oliveira Parente <rm358031@fiap.com.br>, Guilherme Caetano Silva Garrido de Freitas <rm358203@fiap.com.br>, Rodrigo da Silva <rm359650@fiap.com.br>
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pyspark==4.0.0
+Provides-Extra: dev
+Requires-Dist: ruff==0.12.9; extra == "dev"
+Requires-Dist: black==25.1.0; extra == "dev"
+Requires-Dist: build==1.3.0; extra == "dev"

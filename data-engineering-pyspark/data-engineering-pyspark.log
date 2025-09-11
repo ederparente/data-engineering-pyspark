@@ -1,0 +1,120 @@
+2025-09-01 02:40:56 - root - INFO - Logging configurado.
+2025-09-01 02:40:56 - root - INFO - Aplicação iniciada.
+2025-09-01 02:41:01 - pipeline.pipeline - INFO - Pipeline iniciado...
+2025-09-01 02:41:01 - pipeline.pipeline - INFO - Carregando dados de pedidos
+2025-09-01 02:41:02 - io_utils.data_handler - ERROR - Arquivo não encontrado: data/input/pedidos/
+2025-09-01 02:41:02 - pipeline.pipeline - ERROR - Problemas ao carregar dados de pedidos: Erro ao carregar pedidos: [PATH_NOT_FOUND] Path does not exist: file:/home/ubuntu/environment/data-engineering-pyspark/data/input/pedidos. SQLSTATE: 42K03
+2025-09-01 02:41:02 - root - INFO - Sessão Spark finalizada.
+2025-09-01 02:41:02 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 02:47:47 - root - INFO - Logging configurado.
+2025-09-01 02:47:47 - root - INFO - Aplicação iniciada.
+2025-09-01 02:47:52 - pipeline.pipeline - INFO - Pipeline iniciado...
+2025-09-01 02:47:52 - pipeline.pipeline - INFO - Carregando dados de pedidos
+2025-09-01 02:47:53 - io_utils.data_handler - ERROR - Arquivo não encontrado: data/input/pedidos/
+2025-09-01 02:47:53 - pipeline.pipeline - ERROR - Problemas ao carregar dados de pedidos
+2025-09-01 02:47:53 - root - INFO - Sessão Spark finalizada.
+2025-09-01 02:47:53 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:23:23 - root - INFO - Logging configurado.
+2025-09-01 03:23:23 - root - INFO - Aplicação iniciada.
+2025-09-01 03:23:24 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:25:37 - root - INFO - Logging configurado.
+2025-09-01 03:25:37 - root - INFO - Aplicação iniciada.
+2025-09-01 03:25:41 - pipeline.pipeline - INFO - Pipeline iniciado...
+2025-09-01 03:25:41 - pipeline.pipeline - INFO - Carregando dados de pedidos
+2025-09-01 03:25:42 - io_utils.data_handler - ERROR - Arquivo não encontrado: data/input/pedidos/
+2025-09-01 03:25:42 - pipeline.pipeline - ERROR - Problemas ao carregar dados de pedidos: Erro ao carregar pedidos: [PATH_NOT_FOUND] Path does not exist: file:/home/ubuntu/environment/data-engineering-pyspark/data/input/pedidos. SQLSTATE: 42K03
+2025-09-01 03:25:43 - root - INFO - Sessão Spark finalizada.
+2025-09-01 03:25:43 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:28:22 - root - INFO - Logging configurado.
+2025-09-01 03:28:22 - root - INFO - Aplicação iniciada.
+2025-09-01 03:28:26 - pipeline.pipeline - INFO - Pipeline iniciado...
+2025-09-01 03:28:26 - pipeline.pipeline - INFO - Carregando dados de pedidos
+2025-09-01 03:28:27 - pipeline.pipeline - INFO - Carregando dados de pagamentos
+2025-09-01 03:28:27 - io_utils.data_handler - INFO - Definindo schema do dataframe de pagamentos
+2025-09-01 03:28:28 - pipeline.pipeline - INFO - Aplicando transformações...
+2025-09-01 03:28:28 - pipeline.pipeline - INFO - Adicionando a coluna valor_total
+2025-09-01 03:28:28 - processing.transformations - INFO - Adicionando a coluna valor_total
+2025-09-01 03:28:28 - pipeline.pipeline - INFO - Fazendo a junção dos dataframes
+2025-09-01 03:28:28 - processing.transformations - INFO - Fazendo a junção dos dataframes
+2025-09-01 03:28:28 - root - ERROR - Ocorreu um erro inesperado na execução do programa: [CANNOT_CONVERT_COLUMN_INTO_BOOL] Cannot convert column into bool: please use '&' for 'and', '|' for 'or', '~' for 'not' when building DataFrame boolean expressions.
+2025-09-01 03:28:28 - root - INFO - Sessão Spark finalizada.
+2025-09-01 03:28:28 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:30:26 - root - INFO - Logging configurado.
+2025-09-01 03:30:26 - root - INFO - Aplicação iniciada.
+2025-09-01 03:30:30 - pipeline.pipeline - INFO - Pipeline iniciado...
+2025-09-01 03:30:30 - pipeline.pipeline - INFO - Carregando dados de pedidos
+2025-09-01 03:30:31 - pipeline.pipeline - INFO - Carregando dados de pagamentos
+2025-09-01 03:30:31 - io_utils.data_handler - INFO - Definindo schema do dataframe de pagamentos
+2025-09-01 03:30:32 - pipeline.pipeline - INFO - Aplicando transformações...
+2025-09-01 03:30:32 - pipeline.pipeline - INFO - Adicionando a coluna valor_total
+2025-09-01 03:30:32 - processing.transformations - INFO - Adicionando a coluna valor_total
+2025-09-01 03:30:32 - pipeline.pipeline - INFO - Fazendo a junção dos dataframes
+2025-09-01 03:30:32 - processing.transformations - INFO - Fazendo a junção dos dataframes
+2025-09-01 03:30:32 - pipeline.pipeline - INFO - Salvando resultado em formato Parquet...
+2025-09-01 03:30:40 - io_utils.data_handler - INFO - Dados salvos com sucesso em: data/output/pedidos_pagamentos/
+2025-09-01 03:30:40 - root - INFO - Sessão Spark finalizada.
+2025-09-01 03:30:40 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:35:31 - root - INFO - Logging configurado.
+2025-09-01 03:35:31 - root - INFO - Aplicação iniciada.
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Error while receiving.
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+RuntimeError: reentrant call inside <_io.BufferedReader name=4>
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:35:35 - root - ERROR - Exception while sending command.
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+RuntimeError: reentrant call inside <_io.BufferedReader name=4>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 566, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Error while receiving.
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/core/context.py", line 389, in signal_handler
+    self.cancelAllJobs()
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/core/context.py", line 2487, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 335, in get_return_value
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o16.sc
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:35:35 - root - ERROR - Exception while sending command.
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/core/context.py", line 389, in signal_handler
+    self.cancelAllJobs()
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/core/context.py", line 2487, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 335, in get_return_value
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o16.sc
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "/home/ubuntu/environment/data-engineering-pyspark/.venv/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.9-src.zip/py4j/clientserver.py", line 566, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Closing down clientserver connection
+2025-09-01 03:35:35 - py4j.clientserver - INFO - Closing down clientserver connection
